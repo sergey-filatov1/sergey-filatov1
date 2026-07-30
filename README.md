@@ -1,16 +1,14 @@
-## Hi there 👋
+### Привіт! Я Сергій 👋
 
-<!--
-**sergey-filatov1/sergey-filatov1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Я починаючий Full-stack розробник. Активно вивчаю сучасні вебтехнології, створюю адаптивні макети та практикуюсь у написанні коду.
 
-Here are some ideas to get you started:
+#### 🛠 Стек технологій:
+* Frontend: HTML5, CSS3, JavaScript
+* Інструменти: Git, GitHub, VS Code
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### 📌 Чим займаюся зараз:
+* Розробкою та вдосконаленням навчальних проєктів (Home Work).
+* Вивченням програмування та поглибленням навичок у JavaScript.
+
+#### 📫 Як зв'язатися зі мною:
+* Email: filatov.kharkov@gmail.com
